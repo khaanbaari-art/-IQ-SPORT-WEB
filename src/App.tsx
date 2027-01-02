@@ -2,7 +2,7 @@ import {useState} from 'react'
 import {Activity,ArrowDownToLine,ArrowLeft,ArrowRight,BookOpen,CheckCircle2,Globe2,Menu,ShieldCheck,Smartphone,Trophy,Users,CalendarDays,Bell,Settings,ChevronDown,MessageCircle,X,Zap,Layers,ChartNoAxesCombined} from 'lucide-react'
 
 type Lang='fa'|'ps'|'en'
-const APK_URL='https://github.com/khaanbaari-art/IQ-SPORT/actions/runs/52921375353'
+const APK_URL='https://github.com/khaanbaari-art/IQ-SPORT/releases/download/v1.0/app-release.apk'
 const logo='https://raw.githubusercontent.com/khaanbaari-art/IQ-SPORT/main/file_00000000ecb092a7ac18cc81aefbccd5.png'
 
 const content={
